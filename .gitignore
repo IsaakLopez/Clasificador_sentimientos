@@ -1,0 +1,37 @@
+# --- Entorno virtual ---
+venv/
+.venv/
+env/
+ENV/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# --- Jupyter / Colab ---
+.ipynb_checkpoints/
+
+# --- Datasets (pesados; train.csv supera el límite de 100 MB de GitHub) ---
+*.csv
+data/
+
+# --- Archivos generados que no van al repositorio ---
+*.zip
+
+# --- Streamlit (credenciales locales) ---
+.streamlit/secrets.toml
+
+# --- Variables de entorno ---
+.env
+
+# --- Sistema operativo y editores ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# IMPORTANTE: NO ignorar modelo_sentimientos.joblib.
+# Streamlit Community Cloud lo necesita para cargar el modelo.

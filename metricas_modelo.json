@@ -1,0 +1,26 @@
+{
+  "dataset": "Multilingual Amazon Reviews Corpus (español)",
+  "modo": "B",
+  "n_reseñas": 9998,
+  "clases": [
+    "negativo",
+    "neutral",
+    "positivo"
+  ],
+  "mapeo_estrellas": {
+    "1": "negativo",
+    "2": "negativo",
+    "3": "neutral",
+    "4": "positivo",
+    "5": "positivo"
+  },
+  "mejores_parametros": {
+    "clf__C": "0.5",
+    "tfidf__palabras__ngram_range": "(1, 3)"
+  },
+  "accuracy_test": 0.7205,
+  "f1_macro_test": 0.6819,
+  "accuracy_test_externo": null,
+  "f1_macro_test_externo": null,
+  "scikit_learn": "1.9.1"
+}
